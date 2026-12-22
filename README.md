@@ -18,3 +18,6 @@ Server: http://localhost:3000
 
 ## MongoDB
 Run cinema.mongodb.js in mongosh: setup once, then Q5 to Q9.
+
+## Sorry Sir
+MongoDB screenshots are missing: queries are written in cinema.mongodb.js but I could not run them due to setup issues.
